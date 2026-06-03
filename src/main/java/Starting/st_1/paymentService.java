@@ -28,3 +28,7 @@ public class paymentService {
         System.out.println("After");
     }
 }
+//without DI -> i. tight coupling
+//              ii.Hard to Test
+//              iii.Scattered Object Creation
+
